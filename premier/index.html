@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+	  <!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	 	})(window,document,'script','dataLayer','GTM-KSJ7JJRK');</script>
+		<!-- End Google Tag Manager -->
+
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="qZ17nRgrt_vnRTyGSkjIA53ReCBnvqHFxjuXUFt70NM" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name= "author" content="Waldan Wafriullah Najmi bin Azizi">
+<title>Kalkulator PNG MRSM V2.0 | By Waldan, Azriff, Adlan</title>
+<meta name="description" content="Aplikasi web MRSM PNG Calculator (Kalkulator PNG MRSM) terbaik dan moden yang dibina untuk pelajar mengira GPA dan CGPA akademik.">
+<meta name="keywords" content="kalkulator png, waldan wafriullah najmi, waldan wafriullah najmi bin azizi, kalkulator png mrsm, png calculator, mrsm png calculator, waldan, calculator png mrsm, mrsm taiping, maresmart, taiping">
+<meta property="og:image" content="logoo.png">
+<meta property="og:title" content="MRSM PNG Calculator V2.0 - By Waldan, Azriff, Adlann">
+<meta property="og:description" content="Aplikasi web MRSM PNG Calculator (Kalkulator PNG MRSM) terbaik dan moden yang dibina untuk pelajar mengira GPA dan CGPA akademik.">
+<link rel="icon" href="wlogoo.png?v=3" type="image/png">   
+<style>
+
+html {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("bg.JPG");
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-attachment: fixed; 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0; 
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 { margin-bottom: 5px; margin-top: 100px; }
+.section { margin: 15px 0; }
+label { display: block; margin: 8px 0 3px 0; font-weight: normal; }
+input[type="text"], input[type="number"] { padding: 5px; width: 120px; text-align: center; font-size: 16px; height:12px; }
+button { padding: 8px 16px; font-size: 16px; cursor: pointer; }
+
+.button-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;      
+}
+
+
+button {
+    font-family: inherit;
+    font-weight: 400 !important; /* Kurangkan ketebalan font */
+    -webkit-font-smoothing: antialiased; /* Bagi font nampak smooth & clean */
+}
+
+
+.button-container button {
+    width: 280px;           
+    margin: 10px 0;         
+    border-radius: 12px;    
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 18px 0;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    color: white; 
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.footer-container {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  background: transparent;
+  margin-top: auto;
+}
+
+.footer-container p {
+  color: rgba(224, 224, 224, 1.0);
+  font-size: 0.8rem;
+  font-family: inherit;
+  margin: 5px 0;
+}
+    
+#topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 999;
+    box-sizing: border-box;
+}
+
+#logoGroup {
+    position: fixed;
+    top: 15px;
+    left: 15px; 
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.75);
+    border-radius: 40px;
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+#menuContainer {
+    position: absolute;
+    top: 25px;    
+    right: 30px;  
+    display: flex;
+    align-items: center;
+}
+
+#menuDropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: left;
+    min-width: 150px;
+    z-index: 1000;
+}
+
+@media (max-width: 600px) {
+    #topBar {
+        height: 55px; 
+        padding: 5px 10px;
+    }
+
+    #logoGroup {
+        position: static;
+        padding: 5px 10px;
+        gap: 8px;
+    }
+
+    #logoGroup img {
+        height: 24px !important;   
+        width: auto;    
+    }
+
+    #menuContainer {
+        position: static;
+    }
+    
+    #menuContainer button {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+
+    h1 {
+        margin-top: 80px;
+        font-size: 24px;
+    }
+}    
+</style>
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSJ7JJRK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div id="topBar">
+    <div id="logoGroup">
+        <img src="MRSM.png" style="height:38px;">
+        <img src="pngcalc.png" style="height:40px;">
+    </div>
+    <div id="menuContainer">
+        <button id="menuButton" style="
+            padding: 8px 14px;
+            background: rgba(255,255,255,0.6);
+            border: none;
+            border-radius: 6px;
+            backdrop-filter: blur(6px);
+            cursor: pointer;
+            font-weight: normal;
+        ">Menu ⋮</button>
+        <div id="menuDropdown">
+            <button onclick="window.open(https://forms.gle/SjDSUtrYgxLxZuso9)" style="display:block; width:100%; margin-bottom:5px;">Feedback 📝</button>
+            <button onclick="document.getElementById('tutorialModal').style.display='flex'" style="display:block; width:100%;">Tutorial 🎥</button>
+        </div>
+    </div>
+</div>
+
+<div class="main-content">
+    <h1>PNG Calculator</h1>
+
+    <div class="button-container">
+        <button class='btn-glass' onclick="location.href='lowerform/index.html'">Lower Form (F1-F3)</button>
+        <button class='btn-glass' onclick="location.href='form4/index.html'">Form 4</button>
+        <button class='btn-glass' onclick="location.href='form5/index.html'">Form 5</button>
+        <button class='btn-glass' onclick="location.href='allabtpng/index.html'">All About GPA</button>
+        <button class='btn-glass' onclick="location.href='contact/index.html'">Contact Us</button>    
+    </div>
+</div>
+
+<div id="tutorialModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); backdrop-filter: blur(3px); justify-content:center; align-items:center; z-index:1001;">
+<div style="background:white; padding:15px; border-radius:10px; width:90%; max-width:500px; text-align:center;">
+<h3>User Tutorial</h3>
+<video id="tutoVideo" width="100%" controls>
+<source src="Tutorial.mp4" type="video/mp4">
+</video>
+<br><br>
+<button id="closeTutorial" style="padding:7px 18px; background:#ff4f4f; border:none; border-radius:5px; color:white; cursor:pointer;">Close ✖️</button>
+</div></div>
+
+<script>
+const menuButton = document.getElementById("menuButton");
+const menuDropdown = document.getElementById("menuDropdown");
+menuButton.onclick = () => { menuDropdown.style.display = menuDropdown.style.display === "block" ? "none" : "block"; }
+window.onclick = function(e) {
+  if (!document.getElementById("menuContainer").contains(e.target)) {
+    menuDropdown.style.display = "none";
+  }
+}
+
+window.onload = () => { document.getElementById("tutorialModal").style.display = "flex"; }
+document.getElementById("closeTutorial").onclick = () => {
+    let video = document.getElementById("tutoVideo");
+    video.pause(); video.currentTime = 0;
+    document.getElementById("tutorialModal").style.display = "none";
+}
+</script>
+
+<script data-goatcounter="https://mrsm-mjsc.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+<footer class="footer-container">
+  <p>© 2026 PNG Calculator V2.0. Hak Cipta Terpelihara.</p>
+  <p>Laman web ini menggunakan Google Analytics untuk menganalisis trafik. Data pengiraan gred anda diproses secara tempatan dan tidak disimpan.</p>
+</footer>
+
+	<script src="https://pl31550480.profitableratecpmnetwork.com/19/45/1b/19451bfc659b6e6d36284a0bb766a0d9.js"></script>
+	
+</body>
+</html>
