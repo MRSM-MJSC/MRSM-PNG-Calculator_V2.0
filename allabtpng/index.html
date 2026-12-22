@@ -297,31 +297,269 @@
         justify-content: center;
       }
     }
+    
+    
+:root {
+    --primary-blue: #1e293b;
+    --secondary-blue: #334155;
+    --accent-yellow: #ffffff;
+    --text-dark: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(rgba(0,0,0,0.68), rgba(0,0,0,0.78)),
+        url("../bg.JPG") center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.navbar {
+    background: rgba(255,255,255,0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+}
+
+.nav-container {
+    max-width: 1100px;
+    min-height: 85px;
+    padding: 12px 20px;
+}
+
+.brand {
+    background: white;
+    padding: 9px 18px;
+    border-radius: 50px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    gap: 12px;
+}
+
+.brand img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-title {
+    display: none;
+}
+
+.dropbtn {
+    color: #1e293b;
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-weight: 600;
+}
+
+.dropbtn:hover,
+.dropdown.active .dropbtn {
+    background: rgba(30,41,59,0.1);
+}
+
+.dropdown-content {
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* MAIN CONTENT */
+.container {
+    max-width: 950px;
+    padding: 20px;
+}
+
+.hero-section {
+    padding: 55px 0 30px;
+}
+
+.main-title {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin-bottom: 30px;
+}
+
+/* HUB CARD */
+.hub-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.hub-card.accent-yellow {
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.hub-card h3 {
+    color: white;
+}
+
+.hub-card p {
+    color: #ddd !important;
+}
+
+.btn {
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 30px;
+    color: white;
+    padding: 11px 22px;
+}
+
+.btn:hover {
+    background: rgba(255,255,255,0.35);
+}
+
+/* SECTION HEADINGS */
+.table-section {
+    margin-top: 45px;
+    scroll-margin-top: 110px;
+}
+
+.section-title {
+    color: white;
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 12px;
+    letter-spacing: 0.2px;
+}
+
+/* TABLE CARDS */
+.table-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.styled-table {
+    color: #1e293b;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.styled-table th,
+.styled-table td {
+    border: 1px solid #e2e8f0;
+    padding: 11px 13px;
+}
+
+.styled-table th {
+    background: #1e293b;
+    color: white;
+}
+
+.styled-table th.sub-header {
+    background: #334155;
+    color: white;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+    background: #f1f5f9;
+}
+
+.styled-table tbody tr:hover {
+    background: #e2e8f0;
+}
+
+.table-note {
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* SCROLL INDICATOR */
+.scroll-arrow-hint {
+    background: rgba(255,255,255,0.9);
+    color: #1e293b;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-links {
+        flex-wrap: nowrap;
+    }
+
+    .brand {
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .brand img {
+        height: 30px;
+    }
+
+    .dropbtn {
+        font-size: 12px;
+        padding: 9px 10px;
+    }
+
+    .main-title {
+        font-size: 26px;
+    }
+
+    .section-title {
+        font-size: 17px;
+    }
+
+    .table-card {
+        padding: 10px;
+    }
+}
+
   </style>
 </head>
 <body>
 
-  <header class="navbar">
+<header class="navbar">
     <div class="nav-container">
-      <div class="brand">
-        <span class="logo-icon">🎓</span>
-        <span class="brand-title">PANDUAN PENGIRAAN PNG</span>
-      </div>
-      <nav class="nav-links">
-        <div class="dropdown" id="pngDropdown">
-          <button class="dropbtn" id="dropbtn">
-            Sistem PNG MRSM ▾
-          </button>
-          <div class="dropdown-content">
-            <a href="#gred-menengah-rendah">Gred Menengah Rendah</a>
-            <a href="#gred-menengah-atas">Gred Menengah Atas</a>
-            <a href="#pengiraan">Pengiraan PNG</a>
-            <a href="#gred">Gred & Mata Nilai</a>
-          </div>
+
+        <div class="brand">
+            <img src="../MRSM.png" alt="MRSM Logo">
+            <img src="../pngcalc.png" alt="PNG Calculator">
         </div>
-      </nav>
+
+        <nav class="nav-links">
+            <div class="dropdown" id="pngDropdown">
+                <button class="dropbtn" id="dropbtn">
+                    Sistem PNG MRSM ▾
+                </button>
+
+                <div class="dropdown-content">
+                    <a href="#gred-menengah-rendah">Gred Menengah Rendah</a>
+                    <a href="#gred-menengah-atas">Gred Menengah Atas</a>
+                    <a href="#pengiraan">Pengiraan PNG</a>
+                    <a href="#gred">Gred & Mata Nilai</a>
+                </div>
+            </div>
+        </nav>
+
     </div>
-  </header>
+</header>
+
 
   <main class="container">
     <section id="home" class="hero-section">
